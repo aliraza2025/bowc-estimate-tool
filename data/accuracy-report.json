@@ -1,0 +1,360 @@
+{
+  "generatedAt": "2026-07-10T00:06:38.240Z",
+  "bootstrapSamples": 2000,
+  "hcp": {
+    "total": 8362,
+    "all": {
+      "n": 8362,
+      "mae": 238.81860679262905,
+      "mape": 85.44524368135896,
+      "medianApe": 47.063984674329504,
+      "rmse": 399.60749284749204,
+      "bias": -15.842005501076068,
+      "within10pct": 10.595551303515906,
+      "within25pct": 25.902894044486963,
+      "p90Ape": 172.2866666666667
+    },
+    "exterior": {
+      "n": 2956,
+      "mae": 191.30773680649625,
+      "mape": 74.15494226530727,
+      "medianApe": 45.86785714285714,
+      "rmse": 352.76906884781954,
+      "bias": -28.09157983761827,
+      "within10pct": 10.723951285520975,
+      "within25pct": 26.99594046008119,
+      "p90Ape": 169.95999999999998
+    },
+    "interior_exterior": {
+      "n": 5406,
+      "mae": 264.79754347021725,
+      "mape": 91.61877882487471,
+      "medianApe": 48.288888888888884,
+      "rmse": 423.03126069293626,
+      "bias": -9.14394006659294,
+      "within10pct": 10.525342212356641,
+      "within25pct": 25.305216426193116,
+      "p90Ape": 177.10360360360357
+    },
+    "parcelFound": {
+      "n": 2960,
+      "mae": 264.15866554054116,
+      "mape": 97.22811747903484,
+      "medianApe": 52.16076482987053,
+      "rmse": 390.8084307623952,
+      "bias": 63.32941554054122,
+      "within10pct": 9.45945945945946,
+      "within25pct": 21.891891891891895,
+      "p90Ape": 192.93809523809523
+    },
+    "noParcel": {
+      "n": 5402,
+      "mae": 224.9336430951484,
+      "mape": 78.98887447715288,
+      "medianApe": 45.592727272727274,
+      "rmse": 404.3477003057399,
+      "bias": -59.22360607182274,
+      "within10pct": 11.218067382450943,
+      "within25pct": 28.100703443169195,
+      "p90Ape": 166.92000000000002
+    },
+    "hours": {
+      "n": 6379,
+      "mae": 1.9663489575168305,
+      "mape": 106.8715665892408,
+      "medianApe": 48.352941176470594,
+      "rmse": 2.5140539975790746,
+      "bias": 0.5047625019595665,
+      "within10pct": 11.773005173224643,
+      "within25pct": 26.273710612948737,
+      "p90Ape": 237.5
+    },
+    "bootstrapMae": {
+      "low": 232.71505740253048,
+      "mid": 238.4726237742124,
+      "high": 244.55047955034195
+    }
+  },
+  "hoa": {
+    "units": 17,
+    "price": {
+      "n": 17,
+      "mae": 19.532941176470583,
+      "mape": 5.8717105918443,
+      "medianApe": 5.096428571428565,
+      "rmse": 21.21768380107387,
+      "bias": -5.1047058823529365,
+      "within10pct": 94.11764705882352,
+      "within25pct": 100,
+      "p90Ape": 8.707692307692302
+    },
+    "paneMae": 1.2352941176470589,
+    "samples": [
+      {
+        "address": "1836 Olive Green St #1, Chula Vista, CA 91913",
+        "actualPrice": 280,
+        "predPrice": 294.27,
+        "actualPanes": 38,
+        "predPanes": 40,
+        "actualHours": null,
+        "predHours": 3.16,
+        "panes": {
+          "small": 21,
+          "medium": 16,
+          "large": 3,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #2, Chula Vista, CA 91913",
+        "actualPrice": 260,
+        "predPrice": 280.21,
+        "actualPanes": 36,
+        "predPanes": 38,
+        "actualHours": null,
+        "predHours": 3.02,
+        "panes": {
+          "small": 20,
+          "medium": 15,
+          "large": 3,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #3, Chula Vista, CA 91913",
+        "actualPrice": 307.5,
+        "predPrice": 294.27,
+        "actualPanes": 43,
+        "predPanes": 40,
+        "actualHours": null,
+        "predHours": 3.16,
+        "panes": {
+          "small": 21,
+          "medium": 16,
+          "large": 3,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #4, Chula Vista, CA 91913",
+        "actualPrice": 307.5,
+        "predPrice": 322.67,
+        "actualPanes": 43,
+        "predPanes": 43,
+        "actualHours": null,
+        "predHours": 3.42,
+        "panes": {
+          "small": 22,
+          "medium": 17,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #5, Chula Vista, CA 91913",
+        "actualPrice": 307.5,
+        "predPrice": 322.67,
+        "actualPanes": 43,
+        "predPanes": 43,
+        "actualHours": null,
+        "predHours": 3.42,
+        "panes": {
+          "small": 22,
+          "medium": 17,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #6, Chula Vista, CA 91913",
+        "actualPrice": 307.5,
+        "predPrice": 322.67,
+        "actualPanes": 43,
+        "predPanes": 43,
+        "actualHours": null,
+        "predHours": 3.42,
+        "panes": {
+          "small": 22,
+          "medium": 17,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #7, Chula Vista, CA 91913",
+        "actualPrice": 307.5,
+        "predPrice": 294.27,
+        "actualPanes": 43,
+        "predPanes": 40,
+        "actualHours": null,
+        "predHours": 3.16,
+        "panes": {
+          "small": 21,
+          "medium": 16,
+          "large": 3,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #8, Chula Vista, CA 91913",
+        "actualPrice": 266.5,
+        "predPrice": 280.21,
+        "actualPanes": 36,
+        "predPanes": 38,
+        "actualHours": null,
+        "predHours": 3.02,
+        "panes": {
+          "small": 20,
+          "medium": 15,
+          "large": 3,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #9, Chula Vista, CA 91913",
+        "actualPrice": 280.5,
+        "predPrice": 294.27,
+        "actualPanes": 40,
+        "predPanes": 40,
+        "actualHours": null,
+        "predHours": 3.16,
+        "panes": {
+          "small": 21,
+          "medium": 16,
+          "large": 3,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1836 Olive Green St #10, Chula Vista, CA 91913",
+        "actualPrice": 307.5,
+        "predPrice": 322.67,
+        "actualPanes": 43,
+        "predPanes": 43,
+        "actualHours": null,
+        "predHours": 3.41,
+        "panes": {
+          "small": 22,
+          "medium": 17,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1827 Lavender Ln, Chula Vista, CA 91913",
+        "actualPrice": 390,
+        "predPrice": 356.04,
+        "actualPanes": 47,
+        "predPanes": 48,
+        "actualHours": null,
+        "predHours": 3.65,
+        "panes": {
+          "small": 25,
+          "medium": 19,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1807 Lavender Ln, Chula Vista, CA 91913",
+        "actualPrice": 390,
+        "predPrice": 356.04,
+        "actualPanes": 47,
+        "predPanes": 48,
+        "actualHours": null,
+        "predHours": 3.66,
+        "panes": {
+          "small": 25,
+          "medium": 19,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1858 Wedgewood Pl, Chula Vista, CA 91913",
+        "actualPrice": 357,
+        "predPrice": 336.73,
+        "actualPanes": 47,
+        "predPanes": 45,
+        "actualHours": null,
+        "predHours": 3.52,
+        "panes": {
+          "small": 23,
+          "medium": 18,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1821 Cyan Ln, Chula Vista, CA 91913",
+        "actualPrice": 357,
+        "predPrice": 336.73,
+        "actualPanes": 47,
+        "predPanes": 45,
+        "actualHours": null,
+        "predHours": 3.52,
+        "panes": {
+          "small": 23,
+          "medium": 18,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1861 Burley Wood Ln, Chula Vista, CA 91913",
+        "actualPrice": 357,
+        "predPrice": 336.73,
+        "actualPanes": 47,
+        "predPanes": 45,
+        "actualHours": null,
+        "predHours": 3.52,
+        "panes": {
+          "small": 23,
+          "medium": 18,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1827 Scarlet Pl, Chula Vista, CA 91913",
+        "actualPrice": 397,
+        "predPrice": 356.04,
+        "actualPanes": 49,
+        "predPanes": 48,
+        "actualHours": null,
+        "predHours": 3.68,
+        "panes": {
+          "small": 25,
+          "medium": 19,
+          "large": 4,
+          "skylight": 0
+        }
+      },
+      {
+        "address": "1811 Harvest Orange St, Chula Vista, CA 91913",
+        "actualPrice": 350,
+        "predPrice": 336.73,
+        "actualPanes": 45,
+        "predPanes": 45,
+        "actualHours": null,
+        "predHours": 3.52,
+        "panes": {
+          "small": 23,
+          "medium": 18,
+          "large": 4,
+          "skylight": 0
+        }
+      }
+    ]
+  },
+  "calibration": {
+    "bestHouseBlendParcelJobs": {
+      "mae": 259.9216224662201,
+      "weights": {
+        "line": 0.15,
+        "surface": 0.5499999999999999,
+        "bench": 0.30000000000000004
+      }
+    }
+  }
+}

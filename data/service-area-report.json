@@ -1,0 +1,138 @@
+{
+  "generatedAt": "2026-07-10T22:20:11.196Z",
+  "regions": [
+    {
+      "region": "Coastal North",
+      "cities": [
+        {
+          "city": "Carlsbad",
+          "parcelOk": 20,
+          "geoParcelOk": 19,
+          "n": 20
+        },
+        {
+          "city": "Encinitas",
+          "parcelOk": 20,
+          "geoParcelOk": 20,
+          "n": 20
+        },
+        {
+          "city": "Oceanside",
+          "parcelOk": 15,
+          "geoParcelOk": 15,
+          "n": 15
+        },
+        {
+          "city": "Solana Beach",
+          "parcelOk": 11,
+          "geoParcelOk": 11,
+          "n": 11
+        },
+        {
+          "city": "Del Mar",
+          "parcelOk": 20,
+          "geoParcelOk": 20,
+          "n": 20
+        }
+      ]
+    },
+    {
+      "region": "Inland North",
+      "cities": [
+        {
+          "city": "Escondido",
+          "parcelOk": 20,
+          "geoParcelOk": 20,
+          "n": 20
+        },
+        {
+          "city": "San Marcos",
+          "parcelOk": 4,
+          "geoParcelOk": 4,
+          "n": 4
+        },
+        {
+          "city": "Vista",
+          "parcelOk": 7,
+          "geoParcelOk": 7,
+          "n": 7
+        },
+        {
+          "city": "Poway",
+          "parcelOk": 0,
+          "geoParcelOk": 0,
+          "n": 0
+        }
+      ]
+    },
+    {
+      "region": "Central & Metro",
+      "cities": [
+        {
+          "city": "San Diego",
+          "parcelOk": 20,
+          "geoParcelOk": 20,
+          "n": 20
+        },
+        {
+          "city": "La Mesa",
+          "parcelOk": 20,
+          "geoParcelOk": 17,
+          "n": 20
+        },
+        {
+          "city": "Lemon Grove",
+          "parcelOk": 1,
+          "geoParcelOk": 1,
+          "n": 1
+        },
+        {
+          "city": "Santee",
+          "parcelOk": 3,
+          "geoParcelOk": 2,
+          "n": 3
+        },
+        {
+          "city": "La Jolla",
+          "parcelOk": 20,
+          "geoParcelOk": 20,
+          "n": 20
+        }
+      ]
+    },
+    {
+      "region": "South Bay",
+      "cities": [
+        {
+          "city": "Chula Vista",
+          "parcelOk": 18,
+          "geoParcelOk": 17,
+          "n": 18
+        },
+        {
+          "city": "Coronado",
+          "parcelOk": 20,
+          "geoParcelOk": 20,
+          "n": 20
+        },
+        {
+          "city": "Imperial Beach",
+          "parcelOk": 3,
+          "geoParcelOk": 3,
+          "n": 3
+        },
+        {
+          "city": "National City",
+          "parcelOk": 7,
+          "geoParcelOk": 7,
+          "n": 7
+        }
+      ]
+    }
+  ],
+  "total": {
+    "parcel": 229,
+    "geoParcel": 223,
+    "n": 229
+  }
+}

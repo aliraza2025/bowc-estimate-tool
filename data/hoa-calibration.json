@@ -1,0 +1,314 @@
+{
+  "generatedAt": "2026-07-09T23:52:06.485Z",
+  "sourceFiles": [
+    "Chula_Vista_HOA_Job_Quote.xlsx",
+    "Per Hour Price Historic Data.xlsx"
+  ],
+  "townhomeUnits": [
+    {
+      "address": "1836 Olive Green St #1, Chula Vista, CA 91913",
+      "sqft": 1292,
+      "bedrooms": 2,
+      "bathrooms": 2.5,
+      "panes": {
+        "small": 20,
+        "medium": 15,
+        "large": 3,
+        "skylight": 0
+      },
+      "totalPanes": 38,
+      "price": 280,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #2, Chula Vista, CA 91913",
+      "sqft": 1175,
+      "bedrooms": 2,
+      "bathrooms": 2.5,
+      "panes": {
+        "small": 20,
+        "medium": 13,
+        "large": 3,
+        "skylight": 0
+      },
+      "totalPanes": 36,
+      "price": 260,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #3, Chula Vista, CA 91913",
+      "sqft": 1419,
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "panes": {
+        "small": 25,
+        "medium": 14,
+        "large": 4,
+        "skylight": 0
+      },
+      "totalPanes": 43,
+      "price": 307.5,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #4, Chula Vista, CA 91913",
+      "sqft": 1604,
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "panes": {
+        "small": 25,
+        "medium": 14,
+        "large": 4,
+        "skylight": 0
+      },
+      "totalPanes": 43,
+      "price": 307.5,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #5, Chula Vista, CA 91913",
+      "sqft": 1605,
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "panes": {
+        "small": 25,
+        "medium": 14,
+        "large": 4,
+        "skylight": 0
+      },
+      "totalPanes": 43,
+      "price": 307.5,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #6, Chula Vista, CA 91913",
+      "sqft": 1604,
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "panes": {
+        "small": 25,
+        "medium": 14,
+        "large": 4,
+        "skylight": 0
+      },
+      "totalPanes": 43,
+      "price": 307.5,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #7, Chula Vista, CA 91913",
+      "sqft": 1419,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "panes": {
+        "small": 25,
+        "medium": 14,
+        "large": 4,
+        "skylight": 0
+      },
+      "totalPanes": 43,
+      "price": 307.5,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #8, Chula Vista, CA 91913",
+      "sqft": 1175,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "panes": {
+        "small": 19,
+        "medium": 14,
+        "large": 3,
+        "skylight": 0
+      },
+      "totalPanes": 36,
+      "price": 266.5,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #9, Chula Vista, CA 91913",
+      "sqft": 1292,
+      "bedrooms": 2,
+      "bathrooms": 2.5,
+      "panes": {
+        "small": 23,
+        "medium": 14,
+        "large": 3,
+        "skylight": 0
+      },
+      "totalPanes": 40,
+      "price": 280.5,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1836 Olive Green St #10, Chula Vista, CA 91913",
+      "sqft": 1565,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "panes": {
+        "small": 25,
+        "medium": 14,
+        "large": 4,
+        "skylight": 0
+      },
+      "totalPanes": 43,
+      "price": 307.5,
+      "propertyType": "Townhome"
+    },
+    {
+      "address": "1827 Lavender Ln, Chula Vista, CA 91913",
+      "sqft": 2253,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "panes": {
+        "small": 20,
+        "medium": 22,
+        "large": 5,
+        "skylight": 0
+      },
+      "totalPanes": 47,
+      "price": 390,
+      "propertyType": "Single Family Home"
+    },
+    {
+      "address": "1807 Lavender Ln, Chula Vista, CA 91913",
+      "sqft": 2253,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "panes": {
+        "small": 20,
+        "medium": 22,
+        "large": 5,
+        "skylight": 0
+      },
+      "totalPanes": 47,
+      "price": 390,
+      "propertyType": "Single Family Home"
+    },
+    {
+      "address": "1858 Wedgewood Pl, Chula Vista, CA 91913",
+      "sqft": 1822,
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "panes": {
+        "small": 22,
+        "medium": 22,
+        "large": 3,
+        "skylight": 0
+      },
+      "totalPanes": 47,
+      "price": 357,
+      "propertyType": "Single Family Home"
+    },
+    {
+      "address": "1821 Cyan Ln, Chula Vista, CA 91913",
+      "sqft": 1822,
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "panes": {
+        "small": 22,
+        "medium": 22,
+        "large": 3,
+        "skylight": 0
+      },
+      "totalPanes": 47,
+      "price": 357,
+      "propertyType": "Single Family Home"
+    },
+    {
+      "address": "1861 Burley Wood Ln, Chula Vista, CA 91913",
+      "sqft": 1822,
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "panes": {
+        "small": 22,
+        "medium": 22,
+        "large": 3,
+        "skylight": 0
+      },
+      "totalPanes": 47,
+      "price": 357,
+      "propertyType": "Single Family Home"
+    },
+    {
+      "address": "1827 Scarlet Pl, Chula Vista, CA 91913",
+      "sqft": 2097,
+      "bedrooms": 4,
+      "bathrooms": 3.5,
+      "panes": {
+        "small": 22,
+        "medium": 22,
+        "large": 5,
+        "skylight": 0
+      },
+      "totalPanes": 49,
+      "price": 397,
+      "propertyType": "Single Family Home"
+    },
+    {
+      "address": "1811 Harvest Orange St, Chula Vista, CA 91913",
+      "sqft": 1822,
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "panes": {
+        "small": 20,
+        "medium": 22,
+        "large": 3,
+        "skylight": 0
+      },
+      "totalPanes": 45,
+      "price": 350,
+      "propertyType": "Single Family Home"
+    }
+  ],
+  "townhomePaneModel": {
+    "sqftSlope": 0.0104,
+    "sqftIntercept": 26.24,
+    "paneMix": {
+      "small": 0.519,
+      "medium": 0.396,
+      "large": 0.085
+    },
+    "minPanes": 36,
+    "maxPanes": 49
+  },
+  "benchmarks": {
+    "townhomeInteriorExterior": 325,
+    "singleFamilyInteriorExterior": 395
+  },
+  "labor": {
+    "billRatePerHour": 120,
+    "customerMarkup": 1.5,
+    "setupHours": 0.5,
+    "priceTiers": [
+      {
+        "jobPrice": 180,
+        "laborBase": 120
+      },
+      {
+        "jobPrice": 220,
+        "laborBase": 146.6666667
+      },
+      {
+        "jobPrice": 270,
+        "laborBase": 180
+      },
+      {
+        "jobPrice": 294,
+        "laborBase": 196
+      },
+      {
+        "jobPrice": 336,
+        "laborBase": 224
+      },
+      {
+        "jobPrice": 378,
+        "laborBase": 252
+      },
+      {
+        "jobPrice": 420,
+        "laborBase": 280
+      }
+    ]
+  }
+}

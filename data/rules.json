@@ -1,0 +1,144 @@
+{
+  "sqftBands": [
+    {
+      "min": 0,
+      "max": 1500,
+      "basePanes": 28
+    },
+    {
+      "min": 1501,
+      "max": 2200,
+      "basePanes": 42
+    },
+    {
+      "min": 2201,
+      "max": 3200,
+      "basePanes": 55
+    },
+    {
+      "min": 3201,
+      "max": 5000,
+      "basePanes": 70
+    },
+    {
+      "min": 5001,
+      "max": null,
+      "basePanes": 88
+    }
+  ],
+  "storyMultipliers": {
+    "1": 1,
+    "2": 1.12,
+    "3": 1.22
+  },
+  "paneMix": {
+    "small": 0.1,
+    "medium": 0.68,
+    "large": 0.22
+  },
+  "bundleBorderlineBuffer": 5,
+  "benchmarks": {
+    "exteriorOnlyAvg": 212,
+    "interiorExteriorAvg": 350,
+    "interiorOnlyAvg": 140
+  },
+  "surfaceConversion": {
+    "smallPerStandard": 3,
+    "largePerStandard": 2
+  },
+  "propertyKinds": {
+    "house": {
+      "sqftBands": [
+        {
+          "min": 0,
+          "max": 1500,
+          "basePanes": 28
+        },
+        {
+          "min": 1501,
+          "max": 2200,
+          "basePanes": 42
+        },
+        {
+          "min": 2201,
+          "max": 3200,
+          "basePanes": 55
+        },
+        {
+          "min": 3201,
+          "max": null,
+          "basePanes": 70
+        }
+      ],
+      "storyMultipliers": {
+        "1": 1,
+        "2": 1.12,
+        "3": 1.22
+      },
+      "paneMix": {
+        "small": 0.1,
+        "medium": 0.68,
+        "large": 0.22
+      }
+    },
+    "townhome": {
+      "paneModel": {
+        "sqftSlope": 0.0104,
+        "sqftIntercept": 26.24,
+        "paneMix": {
+          "small": 0.519,
+          "medium": 0.396,
+          "large": 0.085
+        },
+        "minPanes": 36,
+        "maxPanes": 49
+      },
+      "benchmarkInteriorExterior": 325
+    },
+    "apartment": {
+      "sqftCap": 2800,
+      "surfaceMultiplier": 0.7,
+      "benchmarkInteriorExterior": 276
+    },
+    "condo": {
+      "sqftCap": 2800,
+      "surfaceMultiplier": 0.65,
+      "benchmarkInteriorExterior": 268
+    }
+  },
+  "labor": {
+    "billRatePerHour": 120,
+    "customerMarkup": 1.5,
+    "setupHours": 0.5,
+    "priceTiers": [
+      {
+        "jobPrice": 180,
+        "laborBase": 120
+      },
+      {
+        "jobPrice": 220,
+        "laborBase": 146.6666667
+      },
+      {
+        "jobPrice": 270,
+        "laborBase": 180
+      },
+      {
+        "jobPrice": 294,
+        "laborBase": 196
+      },
+      {
+        "jobPrice": 336,
+        "laborBase": 224
+      },
+      {
+        "jobPrice": 378,
+        "laborBase": 252
+      },
+      {
+        "jobPrice": 420,
+        "laborBase": 280
+      }
+    ]
+  }
+}

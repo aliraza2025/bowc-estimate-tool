@@ -1,0 +1,217 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-bowc-primary: #00aeef;
+  --color-bowc-primary-dark: #0077b6;
+  --color-bowc-slate: #4a5568;
+  --color-bowc-heading: #2d3748;
+  --color-bowc-muted: #718096;
+  --color-bowc-border: #cbd5e0;
+  --color-bowc-page: #f7fafc;
+  --color-bowc-surface: #ffffff;
+  --color-bowc-tint: #e6f7fd;
+  --color-bowc-tint-border: #b3e5fc;
+  --shadow-bowc: 0 4px 18px rgba(0, 119, 182, 0.1);
+  --shadow-bowc-lg: 0 8px 28px rgba(0, 119, 182, 0.14);
+  --radius-bowc: 0.75rem;
+  --radius-bowc-lg: 1rem;
+}
+
+body {
+  font-family: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+  color: var(--color-bowc-slate);
+  background: var(--color-bowc-page);
+}
+
+/* Explicit styles — @apply with custom tokens was not rendering borders on inputs */
+.bowc-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e0;
+  border-radius: 1rem;
+  box-shadow: 0 4px 18px rgba(0, 119, 182, 0.1);
+}
+
+.bowc-input {
+  display: block;
+  width: 100%;
+  border: 1px solid #cbd5e0;
+  border-radius: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: #ffffff;
+  color: #2d3748;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.bowc-input:focus {
+  outline: none;
+  border-color: #00aeef;
+  box-shadow: 0 0 0 3px rgba(0, 174, 239, 0.25);
+}
+
+.bowc-input:disabled {
+  background: #f7fafc;
+  color: #718096;
+}
+
+select.bowc-input {
+  cursor: pointer;
+}
+
+.bowc-btn-primary {
+  background: #00aeef;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.bowc-btn-primary:hover:not(:disabled) {
+  background: #0077b6;
+}
+
+.bowc-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.bowc-btn-secondary {
+  background: #ffffff;
+  color: #0077b6;
+  font-weight: 500;
+  border-radius: 0.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #b3e5fc;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.bowc-btn-secondary:hover:not(:disabled) {
+  background: #e6f7fd;
+}
+
+.bowc-btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.bowc-link {
+  color: #0077b6;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.bowc-link:hover {
+  color: #00aeef;
+}
+
+.bowc-page-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+.bowc-section-title {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.bowc-input::placeholder {
+  color: #a0aec0;
+}
+
+input.bowc-input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+input.bowc-input[type="number"]::-webkit-outer-spin-button,
+input.bowc-input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+textarea.bowc-input,
+.bowc-textarea {
+  min-height: 4rem;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.bowc-map-placeholder {
+  height: 16rem;
+  border-radius: 0.75rem;
+  border: 1px dashed #cbd5e0;
+  background: #f7fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  color: #718096;
+}
+
+.bowc-map-frame {
+  height: 16rem;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  border: 1px solid #cbd5e0;
+}
+
+.bowc-derivation-panel {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid #b3e5fc;
+  background: #ffffff;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: #4a5568;
+  animation: bowc-derivation-in 0.2s ease-out;
+}
+
+@keyframes bowc-derivation-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bowc-derivation-title {
+  font-weight: 600;
+  color: #0077b6;
+  margin-bottom: 0.5rem;
+}
+
+.bowc-derivation-notes {
+  margin-top: 0.625rem;
+  padding-top: 0.625rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.bowc-derivation-notes-title {
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.35rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.bowc-derivation-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.bowc-derivation-list li {
+  list-style: disc;
+}

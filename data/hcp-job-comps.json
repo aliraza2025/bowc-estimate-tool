@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-07-14T03:38:28.124Z",
+  "source": "housecall-pro-api-aggregates-only",
+  "jobCount": 11482,
+  "addressCount": 0,
+  "withHours": 7595,
+  "withTechs": 8971,
+  "blend": {
+    "minVisits": 1,
+    "weight": 0.9,
+    "hoursRateWeight": 0.35
+  },
+  "ratesByScope": {
+    "exterior": {
+      "medianTicket": 211.5,
+      "medianHours": 2.75,
+      "medianTechs": 1,
+      "dollarsPerHour": 65,
+      "avgDollarsPerHour": 85.56,
+      "n": 18,
+      "nWithHours": 18,
+      "source": "job-tracking-sheet"
+    },
+    "interior": {
+      "medianTicket": 80,
+      "medianHours": 1.25,
+      "medianTechs": 1,
+      "dollarsPerHour": 109.8,
+      "avgDollarsPerHour": 110.65,
+      "n": 249,
+      "nWithHours": 144
+    },
+    "interior_exterior": {
+      "medianTicket": 350,
+      "medianHours": 4,
+      "medianTechs": 2,
+      "dollarsPerHour": 97.5,
+      "avgDollarsPerHour": 101.06,
+      "n": 11,
+      "nWithHours": 11,
+      "source": "job-tracking-sheet"
+    }
+  },
+  "addresses": {},
+  "note": "Per-address comps and tracking-sheet rows removed for public release."
+}

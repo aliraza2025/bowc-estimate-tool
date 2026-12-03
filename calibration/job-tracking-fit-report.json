@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-07-14T03:38:28.136Z",
+  "sheet": "/Users/aliraaza/Documents/jobs AI bot/bowc/outputs/estimate-tool/calibration/job-tracking-sheet.csv",
+  "cleanRows": 18,
+  "baseExteriorRows": 250,
+  "trackingWeight": 50,
+  "exteriorModel": {
+    "version": "exterior-tracking-1784000308113",
+    "intercept": 126.495001,
+    "coefficients": {
+      "sqft": 8.393475,
+      "bedrooms": 91.570606,
+      "bathrooms": -22.608812,
+      "kind_townhome": 0,
+      "kind_condo": 0,
+      "kind_apartment": 0,
+      "lead_angi": 0,
+      "lead_lsa": 0
+    },
+    "rmse": 110.89,
+    "mae": 60.808,
+    "trainingRows": 268,
+    "quoteScale": 0.7855,
+    "preScaleMedianRatio": 1.273
+  },
+  "goldEval": {
+    "mae": 57.94,
+    "mapePct": 25.6,
+    "within25Pct": 66.7,
+    "rows": [
+      {
+        "jobId": "608",
+        "actualExteriorEq": 260,
+        "predictedRaw": 211.15,
+        "ape": 0.18788461538461537,
+        "err": -48.849999999999994
+      },
+      {
+        "jobId": "89",
+        "actualExteriorEq": 295,
+        "predictedRaw": 243.48,
+        "ape": 0.1746440677966102,
+        "err": -51.52000000000001
+      },
+      {
+        "jobId": "2698",
+        "actualExteriorEq": 234,
+        "predictedRaw": 183.15,
+        "ape": 0.21730769230769229,
+        "err": -50.849999999999994
+      },
+      {
+        "jobId": "2708",
+        "actualExteriorEq": 315,
+        "predictedRaw": 183.15,
+        "ape": 0.41857142857142854,
+        "err": -131.85
+      },
+      {
+        "jobId": "2645",
+        "actualExteriorEq": 210,
+        "predictedRaw": 204.14,
+        "ape": 0.02790476190476197,
+        "err": -5.860000000000014
+      },
+      {
+        "jobId": "2742",
+        "actualExteriorEq": 260,
+        "predictedRaw": 213.72,
+        "ape": 0.178,
+        "err": -46.28
+      },
+      {
+        "jobId": "2713",
+        "actualExteriorEq": 195,
+        "predictedRaw": 157.41,
+        "ape": 0.19276923076923078,
+        "err": -37.59
+      },
+      {
+        "jobId": "2748",
+        "actualExteriorEq": 207,
+        "predictedRaw": 222.45,
+        "ape": 0.07463768115942024,
+        "err": 15.449999999999989
+      },
+      {
+        "jobId": "2689",
+        "actualExteriorEq": 195,
+        "predictedRaw": 183.15,
+        "ape": 0.06076923076923074,
+        "err": -11.849999999999994
+      },
+      {
+        "jobId": "2703",
+        "actualExteriorEq": 117,
+        "predictedRaw": 214.39,
+        "ape": 0.8323931623931623,
+        "err": 97.38999999999999
+      },
+      {
+        "jobId": "2697",
+        "actualExteriorEq": 213,
+        "predictedRaw": 192.4,
+        "ape": 0.09671361502347416,
+        "err": -20.599999999999994
+      },
+      {
+        "jobId": "2709",
+        "actualExteriorEq": 153,
+        "predictedRaw": 183.15,
+        "ape": 0.19705882352941181,
+        "err": 30.150000000000006
+      },
+      {
+        "jobId": "2667",
+        "actualExteriorEq": 150,
+        "predictedRaw": 144.64,
+        "ape": 0.03573333333333342,
+        "err": -5.360000000000014
+      },
+      {
+        "jobId": "2693",
+        "actualExteriorEq": 390,
+        "predictedRaw": 207.38,
+        "ape": 0.4682564102564103,
+        "err": -182.62
+      },
+      {
+        "jobId": "2692",
+        "actualExteriorEq": 210,
+        "predictedRaw": 196.6,
+        "ape": 0.06380952380952383,
+        "err": -13.400000000000006
+      },
+      {
+        "jobId": "2560",
+        "actualExteriorEq": 525,
+        "predictedRaw": 211.15,
+        "ape": 0.5978095238095239,
+        "err": -313.85
+      },
+      {
+        "jobId": "2714",
+        "actualExteriorEq": 204,
+        "predictedRaw": 177.39,
+        "ape": 0.1304411764705883,
+        "err": -26.610000000000014
+      },
+      {
+        "jobId": "2684",
+        "actualExteriorEq": 237,
+        "predictedRaw": 179.65,
+        "ape": 0.24198312236286917,
+        "err": -57.349999999999994
+      }
+    ]
+  },
+  "ratesByScope": {
+    "exterior": {
+      "medianTicket": 211.5,
+      "medianHours": 2.75,
+      "medianTechs": 1,
+      "dollarsPerHour": 65,
+      "avgDollarsPerHour": 85.56,
+      "n": 18,
+      "nWithHours": 18,
+      "source": "job-tracking-sheet"
+    },
+    "interior": {
+      "medianTicket": 80,
+      "medianHours": 1.25,
+      "medianTechs": 1,
+      "dollarsPerHour": 109.8,
+      "avgDollarsPerHour": 110.65,
+      "n": 249,
+      "nWithHours": 144
+    },
+    "interior_exterior": {
+      "medianTicket": 350,
+      "medianHours": 4,
+      "medianTechs": 2,
+      "dollarsPerHour": 97.5,
+      "avgDollarsPerHour": 101.06,
+      "n": 11,
+      "nWithHours": 11,
+      "source": "job-tracking-sheet"
+    }
+  },
+  "benchmarks": {
+    "exteriorOnlyAvg": 212,
+    "interiorExteriorAvg": 350
+  }
+}

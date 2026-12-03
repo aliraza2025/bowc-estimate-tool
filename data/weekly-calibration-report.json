@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-07-08T19:47:58.747Z",
+  "totalSavedEstimates": 0,
+  "modeledEstimates": 0,
+  "metrics": {
+    "priceMae": 0,
+    "durationMaeHours": 0,
+    "underbookedPct": 0,
+    "overbookedPct": 0
+  },
+  "coverage": {
+    "withActualPrice": 0,
+    "withActualHours": 0
+  },
+  "notes": [
+    "Add payload.actualFinalPrice and payload.actualHours after job completion for stronger calibration metrics.",
+    "Use this report weekly to decide whether to retrain ml/train-models.mjs."
+  ]
+}

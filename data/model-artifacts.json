@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-07-14T03:38:28.104Z",
+  "trainingSource": "scoped-customer+job-tracking-weighted",
+  "trainingFile": "job-tracking-clean.csv",
+  "trainingRows": 189,
+  "interiorTrainingRows": 227,
+  "interiorExteriorTrainingRows": 5321,
+  "interiorOnlyMultiplier": 0.6667,
+  "interiorExteriorMultiplier": 1.6667,
+  "exteriorPriceModel": {
+    "version": "exterior-tracking-1784000308113",
+    "intercept": 126.495001,
+    "coefficients": {
+      "sqft": 8.393475,
+      "bedrooms": 91.570606,
+      "bathrooms": -22.608812,
+      "kind_townhome": 0,
+      "kind_condo": 0,
+      "kind_apartment": 0,
+      "lead_angi": 0,
+      "lead_lsa": 0
+    },
+    "rmse": 110.89,
+    "mae": 60.808,
+    "trainingRows": 268,
+    "quoteScale": 0.7855,
+    "preScaleMedianRatio": 1.273
+  },
+  "interiorPriceModel": {
+    "version": "interior-1783967038429",
+    "intercept": 318.907874,
+    "coefficients": {
+      "sqft": -62.678843,
+      "bedrooms": -431.289461,
+      "bathrooms": 451.542942,
+      "kind_townhome": 0,
+      "kind_condo": 0,
+      "kind_apartment": 0,
+      "lead_angi": 0,
+      "lead_lsa": 0
+    },
+    "rmse": 130.754,
+    "mae": 65.162,
+    "trainingRows": 227
+  },
+  "interiorExteriorPriceModel": {
+    "version": "interior_exterior-1783967038429",
+    "intercept": -109.546299,
+    "coefficients": {
+      "sqft": -41.44551,
+      "bedrooms": 359.992684,
+      "bathrooms": 478.430597,
+      "kind_townhome": 0,
+      "kind_condo": 0,
+      "kind_apartment": 0,
+      "lead_angi": 0,
+      "lead_lsa": 572.241271
+    },
+    "rmse": 292.462,
+    "mae": 174.202,
+    "trainingRows": 5321
+  },
+  "priceModel": {
+    "version": "legacy-1783967038432",
+    "intercept": 177.35988,
+    "coefficients": {
+      "sqft": 55.070453,
+      "bedrooms": -91.540166,
+      "bathrooms": 51.932759,
+      "stories": 0,
+      "lead_angi": 0,
+      "lead_lsa": 0,
+      "scope_interior_exterior": 0
+    },
+    "rmse": 185.064,
+    "mae": 93.367
+  },
+  "trackingFit": {
+    "sheet": "job-tracking-sheet.csv",
+    "trackingRows": 18,
+    "trackingWeight": 50,
+    "baseExteriorRows": 250,
+    "goldMae": 57.94,
+    "goldMape": 25.6,
+    "within25Pct": 66.7,
+    "quoteScale": 0.7855
+  }
+}

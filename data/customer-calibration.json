@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-07-13T18:23:58.306Z",
+  "sourceFile": "customer-jobs-hcp-training-enriched.csv",
+  "summary": {
+    "totalJobs": 9676,
+    "totalRevenue": 3210603.13,
+    "windowJobCount": 9676,
+    "parcelMatchRate": 28,
+    "minTrainingInvoice": 100
+  },
+  "scopes": {
+    "exterior": {
+      "jobCount": 2781,
+      "avgTicket": 322.98,
+      "medianTicket": 250,
+      "avgHours": 2.51,
+      "hoursSample": 1777
+    },
+    "interior": {
+      "jobCount": 227,
+      "avgTicket": 146.71,
+      "medianTicket": 80,
+      "avgHours": 1.75,
+      "hoursSample": 127
+    },
+    "interior_exterior": {
+      "jobCount": 5968,
+      "avgTicket": 373.6,
+      "medianTicket": 295,
+      "avgHours": 3.99,
+      "hoursSample": 3454
+    }
+  },
+  "bundles": {
+    "50": {
+      "listPrice": 275,
+      "observedPrice": null,
+      "jobCount": 0
+    },
+    "100": {
+      "listPrice": 500,
+      "observedPrice": 500,
+      "jobCount": 0
+    }
+  },
+  "derived": {
+    "medianSurfaces": 47,
+    "pricePerSurface": {
+      "exterior": 6,
+      "interior_exterior": 7.17
+    },
+    "hoursPerSurface": {
+      "exterior": 0.048,
+      "interior_exterior": 0.079
+    }
+  },
+  "benchmarks": {
+    "exteriorOnlyAvg": 212,
+    "interiorOnlyAvg": 140,
+    "interiorExteriorAvg": 350
+  },
+  "confidence": {
+    "exterior": "high",
+    "interior": "medium",
+    "interior_exterior": "high"
+  },
+  "trackingSheet": {
+    "source": "job-tracking-sheet.csv",
+    "rows": 18,
+    "exteriorMedianEquivalent": 212,
+    "bothMedian": 350,
+    "updatedAt": "2026-07-14T03:38:28.135Z"
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "generatedAt": "2026-07-07",
+  "items": [
+    {
+      "uuid": "olit_ec20e923a393466893fb2a9000a4a071",
+      "kind": "pane_exterior_small",
+      "label": "Exterior Small Pane",
+      "price": 1.75,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_de32f12f0aa2447dafe9f574c5f11d71",
+      "kind": "pane_exterior_medium",
+      "label": "Exterior Medium Pane",
+      "price": 5.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_6838e30f2ecb4e98b557900cd208a6cd",
+      "kind": "pane_exterior_large",
+      "label": "Exterior Large Pane",
+      "price": 10.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_3a355116712049189c7b25902c795367",
+      "kind": "pane_exterior_skylight",
+      "label": "Exterior Skylight",
+      "price": 15.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_97eaaca4c90e4da0b9efbdb6dd8f8ede",
+      "kind": "pane_interior_exterior_small",
+      "label": "Small Pane (interior & exterior)",
+      "price": 3.5,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_3d07b26c3e9f49d2bdb1a60d6f16d6b3",
+      "kind": "pane_interior_exterior_medium",
+      "label": "Medium Pane (interior & exterior)",
+      "price": 10.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_8c50099b254947f6a2113ca6782cf8cf",
+      "kind": "pane_interior_exterior_large",
+      "label": "Large Pane (interior & exterior)",
+      "price": 20.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_0beb4c283f894087802af9e480601c3c",
+      "kind": "pane_interior_exterior_skylight",
+      "label": "Interior & Exterior Skylight",
+      "price": 25.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_5a9c0a817c4045608d1fc3cfd3164422",
+      "kind": "bundle_50",
+      "label": "Exterior Only Up to 50 surfaces",
+      "price": 275.0,
+      "unit": "Quantity",
+      "description": "First time customers only. Exterior only up to 50 standard surfaces."
+    },
+    {
+      "uuid": "olit_7adc62a9bc2f41f09cd376de45b2dcaf",
+      "kind": "bundle_100",
+      "label": "Exterior Only Up to 100 Surfaces",
+      "price": 500.0,
+      "unit": "Quantity",
+      "description": "First time customers only. Exterior only up to 100 standard surfaces."
+    },
+    {
+      "uuid": "olit_f80760edd9f34e9a8ab7e70fa432ba0d",
+      "kind": "gutter_package",
+      "label": "$200 Gutter Cleaning Package",
+      "price": 200.0,
+      "unit": "Quantity",
+      "description": "Up to 150 linear feet, up to 2 story."
+    },
+    {
+      "uuid": "olit_e04f2a4323fd44c5bcc3a27d9dfb83be",
+      "kind": "gutter_per_lf_1",
+      "label": "Gutter Cleaning - 1 Story",
+      "price": 1.5,
+      "unit": "Linear Feet"
+    },
+    {
+      "uuid": "olit_97a032e066694346be7eaf9a08e31526",
+      "kind": "gutter_per_lf_2",
+      "label": "Gutter Cleaning - 2 Story",
+      "price": 2.0,
+      "unit": "Linear Feet"
+    },
+    {
+      "uuid": "olit_e95c5339e7b943a0af3f17279795e0bf",
+      "kind": "gutter_per_lf_3",
+      "label": "Gutter Cleaning - 3 Story",
+      "price": 2.5,
+      "unit": "Linear Feet"
+    },
+    {
+      "uuid": "olit_7c2bf8d631e7472cae8820396ef3a14b",
+      "kind": "addon_screen_wash",
+      "label": "Screen Washing",
+      "price": 4.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_899e1fb68c4146809e265a3387cf63c9",
+      "kind": "addon_screen_repair_small",
+      "label": "Screen Repair \u2014 Small",
+      "price": 48.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_90abd70dc97442f28d81c7fbfc9f5713",
+      "kind": "addon_screen_repair_medium",
+      "label": "Screen Repair \u2014 Medium",
+      "price": 62.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_ecbde496ba37436ead164f20566893dd",
+      "kind": "addon_screen_repair_large",
+      "label": "Screen Repair \u2014 Large",
+      "price": 98.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_1a02737b17594caa947a32dc4a118d31",
+      "kind": "addon_deep_track",
+      "label": "Deep Cleaning of Tracks",
+      "price": 12.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_d094eeffb130439eb7ccbc7f74eb9948",
+      "kind": "addon_wind_breaks",
+      "label": "Wind Breaks",
+      "price": 20.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_46f8db8845f94492a34bf3898118bb61",
+      "kind": "addon_solar",
+      "label": "Solar Panel Cleaning",
+      "price": 10.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_4608ec03d0ba430288d8411c1b21a59e",
+      "kind": "lighting_string_1story",
+      "label": "Light String \u2014 Single Story",
+      "price": 7.0,
+      "unit": "Linear Feet"
+    },
+    {
+      "uuid": "olit_58ce80a6924c4a199929b524e693a5f1",
+      "kind": "lighting_string_2story",
+      "label": "Light String \u2014 Double Story",
+      "price": 8.0,
+      "unit": "Linear Feet"
+    },
+    {
+      "uuid": "olit_d98724cceef94734982893ac0633078f",
+      "kind": "lighting_bush_small",
+      "label": "Bush Lights \u2014 Small",
+      "price": 50.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_72910f6317e1409eb79ac24bc3c8f277",
+      "kind": "lighting_bush_medium",
+      "label": "Bush Lights \u2014 Medium",
+      "price": 75.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_19bc9dada78b4851b929eeccbaf874b5",
+      "kind": "lighting_bush_large",
+      "label": "Bush Lights \u2014 Large",
+      "price": 125.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_cb473dceafc3445bbb563a9d00c37fb9",
+      "kind": "lighting_tree_small",
+      "label": "Tree Lights \u2014 up to 6 ft",
+      "price": 100.0,
+      "unit": "Quantity"
+    },
+    {
+      "uuid": "olit_b5aa0648039a4a96b7df775733a922ea",
+      "kind": "lighting_tree_medium",
+      "label": "Tree Lights \u2014 up to 18 ft",
+      "price": 250.0,
+      "unit": "Quantity"
+    }
+  ],
+  "indexes": {
+    "byKind": {
+      "pane_exterior_small": [
+        {
+          "uuid": "olit_ec20e923a393466893fb2a9000a4a071",
+          "kind": "pane_exterior_small",
+          "label": "Exterior Small Pane",
+          "price": 1.75,
+          "unit": "Quantity"
+        }
+      ],
+      "pane_exterior_medium": [
+        {
+          "uuid": "olit_de32f12f0aa2447dafe9f574c5f11d71",
+          "kind": "pane_exterior_medium",
+          "label": "Exterior Medium Pane",
+          "price": 5.0,
+          "unit": "Quantity"
+        }
+      ],
+      "pane_exterior_large": [
+        {
+          "uuid": "olit_6838e30f2ecb4e98b557900cd208a6cd",
+          "kind": "pane_exterior_large",
+          "label": "Exterior Large Pane",
+          "price": 10.0,
+          "unit": "Quantity"
+        }
+      ],
+      "pane_exterior_skylight": [
+        {
+          "uuid": "olit_3a355116712049189c7b25902c795367",
+          "kind": "pane_exterior_skylight",
+          "label": "Exterior Skylight",
+          "price": 15.0,
+          "unit": "Quantity"
+        }
+      ],
+      "pane_interior_exterior_small": [
+        {
+          "uuid": "olit_97eaaca4c90e4da0b9efbdb6dd8f8ede",
+          "kind": "pane_interior_exterior_small",
+          "label": "Small Pane (interior & exterior)",
+          "price": 3.5,
+          "unit": "Quantity"
+        }
+      ],
+      "pane_interior_exterior_medium": [
+        {
+          "uuid": "olit_3d07b26c3e9f49d2bdb1a60d6f16d6b3",
+          "kind": "pane_interior_exterior_medium",
+          "label": "Medium Pane (interior & exterior)",
+          "price": 10.0,
+          "unit": "Quantity"
+        }
+      ],
+      "pane_interior_exterior_large": [
+        {
+          "uuid": "olit_8c50099b254947f6a2113ca6782cf8cf",
+          "kind": "pane_interior_exterior_large",
+          "label": "Large Pane (interior & exterior)",
+          "price": 20.0,
+          "unit": "Quantity"
+        }
+      ],
+      "pane_interior_exterior_skylight": [
+        {
+          "uuid": "olit_0beb4c283f894087802af9e480601c3c",
+          "kind": "pane_interior_exterior_skylight",
+          "label": "Interior & Exterior Skylight",
+          "price": 25.0,
+          "unit": "Quantity"
+        }
+      ],
+      "bundle_50": [
+        {
+          "uuid": "olit_5a9c0a817c4045608d1fc3cfd3164422",
+          "kind": "bundle_50",
+          "label": "Exterior Only Up to 50 surfaces",
+          "price": 275.0,
+          "unit": "Quantity",
+          "description": "First time customers only. Exterior only up to 50 standard surfaces."
+        }
+      ],
+      "bundle_100": [
+        {
+          "uuid": "olit_7adc62a9bc2f41f09cd376de45b2dcaf",
+          "kind": "bundle_100",
+          "label": "Exterior Only Up to 100 Surfaces",
+          "price": 500.0,
+          "unit": "Quantity",
+          "description": "First time customers only. Exterior only up to 100 standard surfaces."
+        }
+      ],
+      "gutter_package": [
+        {
+          "uuid": "olit_f80760edd9f34e9a8ab7e70fa432ba0d",
+          "kind": "gutter_package",
+          "label": "$200 Gutter Cleaning Package",
+          "price": 200.0,
+          "unit": "Quantity",
+          "description": "Up to 150 linear feet, up to 2 story."
+        }
+      ],
+      "gutter_per_lf_1": [
+        {
+          "uuid": "olit_e04f2a4323fd44c5bcc3a27d9dfb83be",
+          "kind": "gutter_per_lf_1",
+          "label": "Gutter Cleaning - 1 Story",
+          "price": 1.5,
+          "unit": "Linear Feet"
+        }
+      ],
+      "gutter_per_lf_2": [
+        {
+          "uuid": "olit_97a032e066694346be7eaf9a08e31526",
+          "kind": "gutter_per_lf_2",
+          "label": "Gutter Cleaning - 2 Story",
+          "price": 2.0,
+          "unit": "Linear Feet"
+        }
+      ],
+      "gutter_per_lf_3": [
+        {
+          "uuid": "olit_e95c5339e7b943a0af3f17279795e0bf",
+          "kind": "gutter_per_lf_3",
+          "label": "Gutter Cleaning - 3 Story",
+          "price": 2.5,
+          "unit": "Linear Feet"
+        }
+      ],
+      "addon_screen_wash": [
+        {
+          "uuid": "olit_7c2bf8d631e7472cae8820396ef3a14b",
+          "kind": "addon_screen_wash",
+          "label": "Screen Washing",
+          "price": 4.0,
+          "unit": "Quantity"
+        }
+      ],
+      "addon_screen_repair_small": [
+        {
+          "uuid": "olit_899e1fb68c4146809e265a3387cf63c9",
+          "kind": "addon_screen_repair_small",
+          "label": "Screen Repair \u2014 Small",
+          "price": 48.0,
+          "unit": "Quantity"
+        }
+      ],
+      "addon_screen_repair_medium": [
+        {
+          "uuid": "olit_90abd70dc97442f28d81c7fbfc9f5713",
+          "kind": "addon_screen_repair_medium",
+          "label": "Screen Repair \u2014 Medium",
+          "price": 62.0,
+          "unit": "Quantity"
+        }
+      ],
+      "addon_screen_repair_large": [
+        {
+          "uuid": "olit_ecbde496ba37436ead164f20566893dd",
+          "kind": "addon_screen_repair_large",
+          "label": "Screen Repair \u2014 Large",
+          "price": 98.0,
+          "unit": "Quantity"
+        }
+      ],
+      "addon_deep_track": [
+        {
+          "uuid": "olit_1a02737b17594caa947a32dc4a118d31",
+          "kind": "addon_deep_track",
+          "label": "Deep Cleaning of Tracks",
+          "price": 12.0,
+          "unit": "Quantity"
+        }
+      ],
+      "addon_wind_breaks": [
+        {
+          "uuid": "olit_d094eeffb130439eb7ccbc7f74eb9948",
+          "kind": "addon_wind_breaks",
+          "label": "Wind Breaks",
+          "price": 20.0,
+          "unit": "Quantity"
+        }
+      ],
+      "addon_solar": [
+        {
+          "uuid": "olit_46f8db8845f94492a34bf3898118bb61",
+          "kind": "addon_solar",
+          "label": "Solar Panel Cleaning",
+          "price": 10.0,
+          "unit": "Quantity"
+        }
+      ],
+      "lighting_string_1story": [
+        {
+          "uuid": "olit_4608ec03d0ba430288d8411c1b21a59e",
+          "kind": "lighting_string_1story",
+          "label": "Light String \u2014 Single Story",
+          "price": 7.0,
+          "unit": "Linear Feet"
+        }
+      ],
+      "lighting_string_2story": [
+        {
+          "uuid": "olit_58ce80a6924c4a199929b524e693a5f1",
+          "kind": "lighting_string_2story",
+          "label": "Light String \u2014 Double Story",
+          "price": 8.0,
+          "unit": "Linear Feet"
+        }
+      ],
+      "lighting_bush_small": [
+        {
+          "uuid": "olit_d98724cceef94734982893ac0633078f",
+          "kind": "lighting_bush_small",
+          "label": "Bush Lights \u2014 Small",
+          "price": 50.0,
+          "unit": "Quantity"
+        }
+      ],
+      "lighting_bush_medium": [
+        {
+          "uuid": "olit_72910f6317e1409eb79ac24bc3c8f277",
+          "kind": "lighting_bush_medium",
+          "label": "Bush Lights \u2014 Medium",
+          "price": 75.0,
+          "unit": "Quantity"
+        }
+      ],
+      "lighting_bush_large": [
+        {
+          "uuid": "olit_19bc9dada78b4851b929eeccbaf874b5",
+          "kind": "lighting_bush_large",
+          "label": "Bush Lights \u2014 Large",
+          "price": 125.0,
+          "unit": "Quantity"
+        }
+      ],
+      "lighting_tree_small": [
+        {
+          "uuid": "olit_cb473dceafc3445bbb563a9d00c37fb9",
+          "kind": "lighting_tree_small",
+          "label": "Tree Lights \u2014 up to 6 ft",
+          "price": 100.0,
+          "unit": "Quantity"
+        }
+      ],
+      "lighting_tree_medium": [
+        {
+          "uuid": "olit_b5aa0648039a4a96b7df775733a922ea",
+          "kind": "lighting_tree_medium",
+          "label": "Tree Lights \u2014 up to 18 ft",
+          "price": 250.0,
+          "unit": "Quantity"
+        }
+      ]
+    }
+  }
+}

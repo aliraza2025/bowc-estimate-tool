@@ -1,0 +1,160 @@
+{
+  "groups": [
+    {
+      "id": "gutters",
+      "label": "Gutter cleaning",
+      "items": [
+        {
+          "kind": "gutter_package",
+          "label": "$200 package",
+          "hint": "Up to 150 LF, up to 2-story",
+          "price": 200,
+          "unit": "job",
+          "input": "toggle"
+        },
+        {
+          "kind": "gutter_linear_feet",
+          "label": "Per linear foot",
+          "hint": "Rate by story ($1.50 / $2 / $2.50)",
+          "unit": "LF",
+          "input": "quantity"
+        }
+      ]
+    },
+    {
+      "id": "screens",
+      "label": "Screens",
+      "items": [
+        {
+          "kind": "addon_screen_wash",
+          "label": "Screen washing",
+          "price": 4,
+          "unit": "screen",
+          "input": "quantity"
+        },
+        {
+          "kind": "addon_screen_repair_small",
+          "label": "Screen repair — small",
+          "price": 48,
+          "unit": "screen",
+          "input": "quantity"
+        },
+        {
+          "kind": "addon_screen_repair_medium",
+          "label": "Screen repair — medium",
+          "price": 62,
+          "unit": "screen",
+          "input": "quantity"
+        },
+        {
+          "kind": "addon_screen_repair_large",
+          "label": "Screen repair — large",
+          "price": 98,
+          "unit": "screen",
+          "input": "quantity"
+        }
+      ]
+    },
+    {
+      "id": "window_extras",
+      "label": "Window extras",
+      "items": [
+        {
+          "kind": "addon_deep_track",
+          "label": "Deep track cleaning",
+          "price": 12,
+          "unit": "track",
+          "input": "quantity"
+        },
+        {
+          "kind": "addon_wind_breaks",
+          "label": "Wind breaks",
+          "price": 20,
+          "unit": "each",
+          "input": "quantity"
+        }
+      ]
+    },
+    {
+      "id": "solar",
+      "label": "Solar",
+      "items": [
+        {
+          "kind": "addon_solar",
+          "label": "Solar panel cleaning",
+          "price": 10,
+          "unit": "panel",
+          "input": "quantity"
+        }
+      ]
+    },
+    {
+      "id": "pressure_washing",
+      "label": "Pressure washing",
+      "items": [
+        {
+          "kind": "pressure_washing_site",
+          "label": "Deck / patio pressure washing",
+          "hint": "No phone price in pricebook — schedule on-site estimate",
+          "input": "toggle",
+          "quoteOnSite": true
+        }
+      ]
+    },
+    {
+      "id": "lighting",
+      "label": "Holiday & summer lighting",
+      "items": [
+        {
+          "kind": "lighting_string_1story",
+          "label": "Light string — single story",
+          "price": 7,
+          "unit": "LF",
+          "input": "quantity"
+        },
+        {
+          "kind": "lighting_string_2story",
+          "label": "Light string — double story",
+          "price": 8,
+          "unit": "LF",
+          "input": "quantity"
+        },
+        {
+          "kind": "lighting_bush_small",
+          "label": "Bush lights — small",
+          "price": 50,
+          "unit": "each",
+          "input": "quantity"
+        },
+        {
+          "kind": "lighting_bush_medium",
+          "label": "Bush lights — medium",
+          "price": 75,
+          "unit": "each",
+          "input": "quantity"
+        },
+        {
+          "kind": "lighting_bush_large",
+          "label": "Bush lights — large",
+          "price": 125,
+          "unit": "each",
+          "input": "quantity"
+        },
+        {
+          "kind": "lighting_tree_small",
+          "label": "Tree lights — up to 6 ft",
+          "price": 100,
+          "unit": "each",
+          "input": "quantity"
+        },
+        {
+          "kind": "lighting_tree_medium",
+          "label": "Tree lights — up to 18 ft",
+          "price": 250,
+          "unit": "each",
+          "input": "quantity"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+sqft,bedrooms,bathrooms,stories,leadSource,scope,invoiceAmount,durationHours
+750,2,2,1,angi,exterior,177.01,2.27
+750,2,2,1,angi,interior_exterior,213.9,2.52
+1851,3,2,2,angi,exterior,268.37,3.05
+1851,3,2,2,angi,interior_exterior,324.3,3.43
+2701,4,3,2,angi,exterior,354.02,3.79
+2701,4,3,2,angi,interior_exterior,427.8,4.28
+4001,4,3,2,angi,exterior,445.38,4.57
+4001,4,3,2,angi,interior_exterior,538.2,5.2

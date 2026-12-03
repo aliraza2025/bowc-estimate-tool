@@ -1,0 +1,34 @@
+# Blue Ocean Window Cleaning — estimate tool (always-on)
+# https://fly.io/docs/reference/configuration/
+
+app = "bowc-estimate-tool"
+primary_region = "lax"
+
+[build]
+  dockerfile = "Dockerfile"
+  [build.args]
+    NEXT_PUBLIC_APP_URL = "https://bowc-estimate-tool.fly.dev"
+
+[env]
+  NODE_ENV = "production"
+  DATA_DIR = "/data"
+  PORT = "8080"
+  HOSTNAME = "0.0.0.0"
+  NEXT_PUBLIC_APP_URL = "https://bowc-estimate-tool.fly.dev"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["app"]
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1
+
+[mounts]
+  source = "bowc_data"
+  destination = "/data"
